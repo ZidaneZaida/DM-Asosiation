@@ -1,0 +1,18 @@
+# Dependensi Praktikum Pertemuan 12 — Penggunaan Perangkat Lunak Data Mining
+# Lingkungan teruji: Python 3.13.18 (kompatibel Python 3.10+)
+# Versi teruji pada lingkungan eksekusi saat ini:
+#   pandas==3.1.1
+#   numpy==2.5.4
+#   matplotlib==3.11.2
+#   scikit-learn==1.9.1
+#   joblib==1.6.0
+
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nbformat>=5.9.0
+nbconvert>=7.16.0
